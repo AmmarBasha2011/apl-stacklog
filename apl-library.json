@@ -1,0 +1,20 @@
+{
+  "name": "stacklog",
+  "package": "stacklog",
+  "version": "1.0.0",
+  "title": "مكتبة stacklog — مكتبة stacklog للغة APL للغة APL",
+  "description": "مكتبة stacklog للغة APL. كلمات عربية للغة APL تلف حزمة stacklog.",
+  "entry": "stacklog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stacklog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stacklog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stacklog"
+}
