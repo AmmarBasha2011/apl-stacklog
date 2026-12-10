@@ -3,7 +3,7 @@
  "package": "stacklog",
  "version": "1.0.0",
  "title": "مكتبة stacklog للغة APL",
- "description": "مكتبة stacklog للغة APL. كلمات عربية للغة APL تلف حزمة stacklog.",
+ "description": "تسجيل الرسائل مع تتبّع نداءاتها بأسماء عربية: الأزمنة والمكدّس.",
  "entry": "stacklog_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
